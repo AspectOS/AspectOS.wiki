@@ -1,1 +1,1 @@
-                                           Made by Aspect Inc. and the AspectOS team
+Made by the AspectOS Team
