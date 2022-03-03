@@ -1,5 +1,5 @@
 # Welcome to the AspectOS Wiki
 
-Welcome to the AspectOS Wiki! This is where you can get information about AspectOS and where you can see behind the scenes of what we do here! 
+Welcome to the AspectOS Wiki! This is where you can read all about AspectOS and the things that we have done and what we have accomplished and failed. Here, you will find many things including all projects, rejected ideas, contributors, and controversy throughout AspectOS history. That way, you know what we have done and what we are looking at as we are moving through time. 
 
-AspectOS is owned by Aspect Inc. and you can go visit the Aspect Inc. wiki here (link coming soon!)
+If you want to know about Aspect Inc, please check out the Aspect Inc. Wiki (link coming soon!)
